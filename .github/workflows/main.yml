@@ -1,0 +1,16 @@
+name: mmm
+on: 
+  workflow_dispatch:
+env:
+  ar: ${{ github.repository }}
+  hi: hallo
+jobs:
+  my-first-job:
+      runs-on: ubuntu-latest
+      steps:
+       - name: one
+         run: echo "hgdhg $ar"
+       - name: two
+         run: echo "hhh $hi"
+              echo "hhdgh:"${{ runner.os }}"
+              echo "gghgg:"${{ runner.name }}
