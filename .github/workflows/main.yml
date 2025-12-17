@@ -13,4 +13,4 @@ jobs:
        - name: two
          run: echo "hhh $hi"
               echo "hhdgh:"${{ runner.os }}"
-              echo "gghgg:"${{ runner.name }}
+              echo "gghgg:"${{ runner.name }}"
